@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🧵 Thari Thunaivan (தறி துணைவன்)
+# ⚡ SmartWeave Technologies
 ### Smart Powerloom Operating System & Digital Textile Ecosystem
 
 **One platform. 50 looms. Smarter production, energy optimization, and real-time client tracking.**
@@ -8,7 +8,7 @@
 Manage machine status, capacity planning, TANGEDCO Time-of-Day electricity costing, 3-stage quality inspections, Razorpay advance payments, and Meta WhatsApp automation from a single unified operating system.
 
 [![Live Demo](https://img.shields.io/badge/Live_Deployment-thari--thunaivan.vercel.app-0070F3?style=for-the-badge&logo=vercel&logoColor=white)](https://thari-thunaivan.vercel.app)
-[![GitHub Repo](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/karthi06vsbian/thari-thunaivan)
+[![GitHub Repo](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sjeeva2910/SmartWeave-Technologies)
 
 [![Next.js](https://img.shields.io/badge/Next.js-15_(App_Router)-black?logo=next.js)](https://nextjs.org/)
 [![Firebase](https://img.shields.io/badge/Firebase-Auth%20%2B%20Firestore-FFCA28?logo=firebase&logoColor=black)](https://firebase.google.com/)
@@ -27,7 +27,7 @@ Manage machine status, capacity planning, TANGEDCO Time-of-Day electricity costi
 
 ## 📌 Overview
 
-**Thari Thunaivan (தறி துணைவன் · TextileFlow)** is an end-to-end textile mill operating system designed specifically for **50-machine powerloom clusters** in South India (Erode, Tiruppur, Coimbatore, Salem). It unifies loom scheduling, shift-wise output logs, TANGEDCO Time-of-Day electricity tracking, bundle-level quality inspections, Razorpay advance payments, and customer order visibility into one streamlined platform.
+**SmartWeave Technologies** is an end-to-end textile mill operating system designed specifically for **50-machine powerloom clusters** in South India (Erode, Tiruppur, Coimbatore, Salem). It unifies loom scheduling, shift-wise output logs, TANGEDCO Time-of-Day electricity tracking, bundle-level quality inspections, Razorpay advance payments, and customer order visibility into one streamlined platform.
 
 Its automated loom allocation engine helps mill managers determine the exact number of looms an order requires, forecasted delivery dates, and expected power consumption costs—before committing machine capacity to the floor.
 
@@ -47,7 +47,7 @@ Its automated loom allocation engine helps mill managers determine the exact num
 | 💳 **Razorpay Advance Payments** | Built-in 20% online advance payment calculation with cryptographic HMAC-SHA256 signature verification. |
 | 🚚 **Live Transport & Transit Tracking** | Interactive Leaflet 3D transit map tracking dispatches and delivery milestones across Tamil Nadu textile corridors (Erode, Tiruppur, Chennai, Salem). |
 | 📱 **6-Stage Client Order Portal** | Self-service customer tracking portal showing yarn prep, loom weaving progress, quality checks, roll packaging, and transit dispatch. |
-| 💬 **Meta WhatsApp Cloud AI Bot** | Bi-directional conversational bot on `+91 63832 63198` for instant OTP login, automated breakdown alerts, daily owner summaries, and live `STATUS` tracking. |
+| 💬 **Meta WhatsApp Cloud AI Bot** | Bi-directional conversational bot for instant OTP login, automated breakdown alerts, daily owner summaries, and live `STATUS` tracking. |
 | 👥 **Role-Based Access Control (RBAC)** | Strict role segregation for **Owner**, **Production Head**, **Accounts**, and **Client** with secure HTTP-only session cookies. |
 
 ---
@@ -88,13 +88,14 @@ Its automated loom allocation engine helps mill managers determine the exact num
 | `/admin/electricity` | Daily TANGEDCO meter entry, peak/normal unit consumption, and solar generation logs | Accounts / Owner |
 | `/admin/whatsapp` | Meta WhatsApp command center, broadcast logger, and simulated chat terminal | Owner |
 | `/api/whatsapp` | Meta WhatsApp Cloud API webhook receiver (challenge handshake & incoming chats) | System / Meta |
-| `/api/cron/daily-summary`| Nightly automated cron job dispatching plant production digest to owners via WhatsApp | Vercel Cron |
+| `/api/cron/daily-summary` | Nightly automated cron job dispatching plant production digest to owners via WhatsApp | Vercel Cron |
 
 ---
 
 ## 🧠 Algorithmic Engines
 
 ### 1. Loom Capacity & Planning Engine (`lib/planning/allocate.ts`)
+
 1. **Filters eligible machines** — Excludes inactive looms, machines under maintenance/breakdown, or incompatible reed widths.
 2. **Checks calendar availability** — Accounts for standard 6-day working weeks and ongoing active batches.
 3. **Ranks candidate looms** — Prioritizes looms based on rated pick speed, historical 30-day efficiency, and lowest breakdown frequency.
@@ -102,6 +103,7 @@ Its automated loom allocation engine helps mill managers determine the exact num
 5. **Generates alternative plans** — Compares fastest-finish, minimum-machine, and overtime alternatives.
 
 ### 2. TANGEDCO Time-of-Day (ToD) Electricity Engine (`lib/costing/power.ts`)
+
 - Implements Tamil Nadu industrial **Tariff III-B**:
   - **Base Rate:** ₹8.00 / kWh (`800 paise`)
   - **Peak Surcharge (6:00 PM – 10:00 PM):** ₹9.50 / kWh (`950 paise` — 20% surcharge)
@@ -110,6 +112,7 @@ Its automated loom allocation engine helps mill managers determine the exact num
 - Reconciles individual machine power estimations (`powerKw × runningHours × loadFactor`) against main energy meters to compute exact cost per woven meter.
 
 ### 3. 3-Stage Quality Inspection Engine (`lib/quality-checks.ts`)
+
 - Multi-tier quality percentage scoring:
   - **Raw Material Quality %:** Fiber purity, trash content, and moisture testing.
   - **Yarn Quality %:** Count strength product (CSP), twist per inch (TPI), and unevenness.
@@ -120,7 +123,7 @@ Its automated loom allocation engine helps mill managers determine the exact num
 
 ## 💬 WhatsApp Cloud API Integration
 
-The system includes a bi-directional Meta WhatsApp Business bot active on **`+91 63832 63198`**:
+The system includes a bi-directional Meta WhatsApp Business bot:
 
 - **Automated Alerts:**
   - Machine breakdown notifications sent directly to the owner within seconds.
@@ -145,8 +148,8 @@ The system includes a bi-directional Meta WhatsApp Business bot active on **`+91
 ### 1. Clone & Install
 
 ```bash
-git clone https://github.com/karthi06vsbian/thari-thunaivan.git
-cd thari-thunaivan
+git clone https://github.com/Sjeeva2910/SmartWeave-Technologies.git
+cd SmartWeave-Technologies
 npm install
 ```
 
@@ -174,7 +177,7 @@ Use the standard demo password **`password123`** for seeded test accounts:
 | `production@textileflow.test` | **Production** | Shift output logs, machine maintenance, and fabric quality checks |
 | `accounts@textileflow.test` | **Accounts** | Daily electricity readings, power costing, and payment verification |
 
-For client testing, visit `/login` and enter any mobile number (e.g., `+91 91790 4348506`) to sign in via WhatsApp OTP or click **Demo client**.
+For client testing, visit `/login` and enter a test mobile number to sign in via WhatsApp OTP or click **Demo client**.
 
 ---
 
@@ -205,10 +208,10 @@ The application is deployed on the **Vercel Edge Network** with continuous integ
 # Firebase Cloud Configuration
 NEXT_PUBLIC_FIREBASE_API_KEY=...
 NEXT_PUBLIC_FIREBASE_PROJECT_ID=...
-FIREBASE_SERVICE_ACCOUNT_KEY={"type":"service_account",...}
+FIREBASE_SERVICE_ACCOUNT_KEY=...
 
 # Razorpay Payment Gateway
-NEXT_PUBLIC_RAZORPAY_KEY_ID=rzp_test_...
+NEXT_PUBLIC_RAZORPAY_KEY_ID=...
 RAZORPAY_KEY_SECRET=...
 
 # Meta WhatsApp Cloud API
@@ -225,7 +228,9 @@ CRON_SECRET=...
 
 <div align="center">
 
-**Thari Thunaivan (தறி துணைவன்) — Smarter Looms. Lower Costs. Transparent Textiles.**  
+**SmartWeave Technologies — Smarter Looms. Lower Costs. Transparent Textiles.**  
 Built for the Tamil Nadu Powerloom Industry. 🧵🇮🇳
 
-</div>
+</div>git add README.md
+git commit -m "Update project README"
+git push
